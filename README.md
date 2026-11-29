@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted; no A-number yet** (lab registry, 29 Nov 2026).
 
-- A______, no-three-in-line subsets of the n X n grid up to the symmetries of the square: **verified** (2026-11-13: verified: guide count n = 1..9). Certificate: complete.
+- A______, no-three-in-line subsets of the n X n grid up to the symmetries of the square: **not-for-oeis** (2026-11-29: 29 Nov 2026: literature search, verdict follows: a(n) is one plus the row sum of A235453 (Heinrich Ludwig, 2014; complete rows n = 1..9); all nine terms match. Not submitted as a new sequence (the guide's decision); the agreement is kept as a control). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
