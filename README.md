@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): no-three-in-line subsets up to symmetry
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 4 Dec 2026).
 
 - A______, no-three-in-line subsets of the n X n grid up to the symmetries of the square: **not-for-oeis** (2026-11-29: 29 Nov 2026: literature search, verdict follows: a(n) is one plus the row sum of A235453 (Heinrich Ludwig, 2014; complete rows n = 1..9); all nine terms match. Not submitted as a new sequence (the guide's decision); the agreement is kept as a control). Certificate: complete.
 
